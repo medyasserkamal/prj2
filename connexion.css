@@ -1,0 +1,17 @@
+.navbar{
+    background-color: rgb(0, 0, 0);
+    width: 100%;
+    box-shadow: 10px 10px 10px gray;
+}
+form{
+    border: 1px;
+}
+
+body{
+    background: linear-gradient(200deg,white, rgb(255, 255, 255), rgb(189, 255, 254));
+  }
+footer{
+    margin-top: 500PX;
+}  
+
+
